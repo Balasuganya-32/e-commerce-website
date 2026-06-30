@@ -1,0 +1,33 @@
+.search-bar {
+  display: flex;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.search-input {
+  flex: 1;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid #ddd;
+  border-radius: 6px 0 0 6px;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: #ff6b6b;
+}
+
+.search-btn {
+  background-color: #ff6b6b;
+  color: #fff;
+  border: none;
+  padding: 0.65rem 1.3rem;
+  border-radius: 0 6px 6px 0;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.search-btn:hover {
+  background-color: #e85555;
+}

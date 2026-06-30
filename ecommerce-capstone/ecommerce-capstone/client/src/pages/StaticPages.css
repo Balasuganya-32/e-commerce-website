@@ -1,0 +1,46 @@
+.static-page h1 {
+  margin-bottom: 1rem;
+  font-size: 1.9rem;
+}
+
+.static-page h2 {
+  margin: 1.5rem 0 0.8rem;
+  font-size: 1.3rem;
+}
+
+.static-page p {
+  margin-bottom: 1rem;
+  color: #444;
+  line-height: 1.7;
+}
+
+.static-page ul {
+  margin-left: 1.2rem;
+  margin-bottom: 1rem;
+  color: #444;
+}
+
+.static-page ul li {
+  margin-bottom: 0.5rem;
+}
+
+.contact-form {
+  background-color: #fff;
+  padding: 1.8rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  max-width: 550px;
+  margin-bottom: 2rem;
+}
+
+.contact-info {
+  background-color: #fff;
+  padding: 1.5rem 1.8rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  max-width: 550px;
+}
+
+.contact-info p {
+  margin-bottom: 0.5rem;
+}

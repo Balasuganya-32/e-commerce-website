@@ -1,0 +1,26 @@
+.not-found-page {
+  min-height: 65vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+.not-found-page h1 {
+  font-size: 6rem;
+  color: #ff6b6b;
+  margin-bottom: 0;
+}
+
+.not-found-page h2 {
+  font-size: 1.6rem;
+  margin-bottom: 0.8rem;
+  color: #1a1a2e;
+}
+
+.not-found-page p {
+  color: #666;
+  margin-bottom: 1.5rem;
+}
